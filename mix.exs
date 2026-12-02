@@ -31,7 +31,7 @@ defmodule SelectoPostgrexMix.MixProject do
 
   defp selecto_db_postgresql_dep do
     ecosystem_dep(:selecto_db_postgresql, "selecto_db_postgresql",
-      ref: "bb60cc473eb5005d1fb44d49b2b7955ad25471a2",
+      ref: "5524997ef222429290ad60e771b1dd30ccb9741f",
       override: true
     )
   end
